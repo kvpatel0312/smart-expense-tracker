@@ -1,0 +1,27 @@
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Spring Boot / Java
+backend/target/
+backend/.mvn/
+backend/.env
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+application-local.properties
